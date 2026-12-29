@@ -219,6 +219,16 @@ Further evolution may include recipe-specific monitoring profiles, production ba
 
 Detailed component decisions, API contracts, storage schemas, security mechanisms, deployment configuration, wiring details and verification procedures are maintained in the appropriate subordinate engineering documentation as the design matures.
 
+## 8. Diagrams
+
+### Conceptual Chamber Layout
+
+![Chamber interior layout](diagrams/chamber-interior-layout.svg)
+
+### Physical Control and Monitoring Interfaces
+
+![Control and monitoring layout](diagrams/chamber-control-monitoring-layout.svg)
+
 ## Related Documentation
 
 - [System Requirements](requirements.md)
