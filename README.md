@@ -1,5 +1,13 @@
 # DIY Meat Curing Chamber
-A delightfully over-engineered solution to the problem of curing meats.
+A delightfully over-engineered DIY solution to the problem of curing meats.
+
+## Current Status
+
+Currently working on R&D, hardware procurement, and monitoring & instrumetation software platform.
+
+## Conceptual Chamber Layout
+
+![Conceptual Chamber interior layout](docs/diagrams/chamber-interior-layout.svg)
 
 ## Project Documentation
 
@@ -13,8 +21,5 @@ A delightfully over-engineered solution to the problem of curing meats.
 - [Testing and Validation](validation/)
 - [Monitoring Software](software/)
 
-## Current Status
-
-Currently working on R&D, hardware procurement, and monitoring and instrumetation software platform.
 
 [Follow the project in the Build Diary](docs/build-log/README.md)
