@@ -223,6 +223,7 @@ Detailed component decisions, API contracts, storage schemas, security mechanism
 
 - [System Requirements](requirements.md)
 - [Project Roadmap](roadmap.md)
+- [Project Build Plan](docs/build-plan.md)
 - [Engineering Decisions](decisions/)
 - [Bill of Materials](../hardware/bill-of-materials.csv)
 - [Build Diary](build-log/README.md)

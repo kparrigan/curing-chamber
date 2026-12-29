@@ -215,6 +215,7 @@ Electrical and refrigeration work must follow equipment ratings, manufacturer in
 ## Related documentation
 
 - [Project Roadmap](roadmap.md)
+- [Project Build Plan](docs/build-plan.md)
 - [System Architecture](architecture.md)
 - [Build Diary](build-log/README.md)
 - [Engineering Decisions](decisions/)
