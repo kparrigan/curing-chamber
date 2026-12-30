@@ -12,6 +12,6 @@
 
 ## Supporting Evidence
 
-- [Whynter initial response — December 29, 2026](../../hardware/vendor-correspondence/whynter/12-29-2026-Case%20%23WHYNCASE700436.md)
+- [Whynter follow up — December 29, 2026](../../hardware/vendor-correspondence/whynter/12-29-2026-Case%20%23WHYNCASE700436.md)
 
 - [Whynter initial response — December 28, 2026](../../hardware/vendor-correspondence/whynter/12-28-2026-Case%20%23WHYNCASE700436.md)
