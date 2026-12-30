@@ -6,7 +6,7 @@ This project all began while reminiscing about hunting Whitetail Deer with my Fa
 
 I love to cook, and ever since purchasing a smoker, have gotten into making sausages and other quick cured meats. While I've made some delicious cured and smoked meats such as Pastrami and Texas Hot Links, there's only so far you can go without a dedicated curing chamber. 
 
-Curing meat frequently requires a lengthy process lasting days or weeks, all at very specific temperatures and humidities you won't find in a home refrigerator. Failure to produce these conditions results in bad tasting food at best, and botulism and other nastiness at worst. Unfortunately, off the shelf curing chambers in the size I need (comfortably handling 10-25lb batches) can cost several thousand dollars. So here we are, turning a relatively cheap beverage fridge into a working curing chamber, complete with all the tech bells and whistles befitting a Principal Software Engineer. Enjoy the ride, which hopefully ends in delicious cured meats. 
+Curing meat frequently requires a lengthy process lasting days or weeks, all at very specific temperatures and humidities you won't find in a home refrigerator. Failure to produce these conditions results in bad tasting food at best, and botulism and other nastiness at worst. Unfortunately, off the shelf curing chambers in the size I need (comfortably handling 10-20lb batches) can cost several thousand dollars. So here we are, turning a relatively cheap beverage fridge into a working curing chamber, complete with all the tech bells and whistles befitting a Principal Software Engineer. Enjoy the ride, which hopefully ends in delicious cured meats. 
 
 ## Conceptual Chamber Layout
 
