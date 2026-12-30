@@ -8,13 +8,13 @@ I love to cook, and ever since purchasing a smoker, have gotten into making saus
 
 Curing meat frequently requires a lengthy process lasting days or weeks, all at very specific temperatures and humidities you won't find in a home refrigerator. Failure to produce these conditions results in bad tasting food at best, and botulism and other nastiness at worst. Unfortunately, off the shelf curing chambers in the size I need (comfortably handling 10-25lb batches) can cost several thousand dollars. So here we are, turning a relatively cheap beverage fridge into a working curing chamber, complete with all the tech bells and whistles befitting a Principal Software Engineer. Enjoy the ride, which hopefully ends in delicious cured meats. 
 
-## Current Status
-
-Currently working on R&D, hardware procurement, and monitoring & instrumentation software platform.
-
 ## Conceptual Chamber Layout
 
 ![Conceptual Chamber interior layout](docs/diagrams/chamber-interior-layout.svg)
+
+## Current Status
+
+Currently working on R&D, hardware procurement, and monitoring & instrumentation software platform.
 
 ## Project Documentation
 
