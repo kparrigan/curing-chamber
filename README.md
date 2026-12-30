@@ -10,7 +10,7 @@ Curing meat frequently requires a lengthy process lasting days or weeks, all at 
 
 ## Current Status
 
-Currently working on R&D, hardware procurement, and monitoring & instrumetation software platform.
+Currently working on R&D, hardware procurement, and monitoring & instrumentation software platform.
 
 ## Conceptual Chamber Layout
 
