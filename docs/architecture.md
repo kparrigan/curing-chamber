@@ -229,6 +229,9 @@ Detailed component decisions, API contracts, storage schemas, security mechanism
 
 ![Control and monitoring layout](diagrams/chamber-control-monitoring-layout.svg)
 
+### Humidifier Location for Improved Humidity Circulation
+![Proposed humidifier location](diagrams/chamber-interior-humidifier.svg)
+
 ## Related Documentation
 
 - [System Requirements](requirements.md)
